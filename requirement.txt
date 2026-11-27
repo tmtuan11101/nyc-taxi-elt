@@ -1,3 +1,5 @@
-request
+requests
 boto
 python-dotenv
+duckdb
+psycopg2-binary

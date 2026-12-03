@@ -1,5 +1,5 @@
 requests
-boto
+boto3
 python-dotenv
 duckdb
 psycopg2-binary

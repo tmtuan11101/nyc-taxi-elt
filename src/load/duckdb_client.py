@@ -24,7 +24,7 @@ def get_duckdb_connection():
     return con
 
 def main():
-    my_db = get_duckdb_connection()
+    my_db = get_duckdb_connection()         
     print(my_db.execute("SELECT schema_name FROM duckdb_schemas() WHERE database_name = 'pg'").fetchall())
 
 if __name__ == "__main__":
